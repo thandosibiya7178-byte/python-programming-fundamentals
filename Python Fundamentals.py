@@ -4,12 +4,13 @@ positive=0 #counter for positive numbers
 negative=0 #counter for negative numbers
 zero=0 #counter for numbers that are 0
 while number!=-1:
-     if number!=-1:
-          number=int(input("Enter a number:"))
-     if number!=-1:
-          if number>0:
-               print("Positive")
-          positive+=1
+     number = int(input("Enter a number (-1 to stop): "))
+
+     if number==-1:
+          break
+     if number>0:
+        print("Positive")
+        positive+=1
 
      elif number<0:
                print("Negative")
